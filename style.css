@@ -1,0 +1,11 @@
+body{
+	background:black;
+	color:white;
+	text-align:center;
+}
+
+h1{
+	text-transform:uppercase;
+	font-family:sans-serif;
+	letter-spacing:0.4em;
+}
