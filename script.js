@@ -3,7 +3,7 @@ const video = document.createElement("video");
 video.muted = true;
 video.loop = true;
 video.playsInline = true;
-video.style.width = "100%";
+video.style.display = "none";
 document.body.appendChild(video);
 
 vin.onchange = function () {
@@ -13,7 +13,7 @@ vin.onchange = function () {
 const art = document.getElementById("asciiscreen");
 const canvas = document.createElement("canvas");
 const ctx = canvas.getContext("2d");
-const chars = " .,-=:;+*!?%S&§#@";
+const chars = "?%&§#@";
 
 function draw() {
 	  if (video.videoWidth) {
@@ -30,6 +30,7 @@ function draw() {
 			            if ((i / 4 + 1) % w === 0) text += "\n";
 			          }
 		      art.textContent = text;
+		  art.style.backgroundImage = "url(" + canvas.toDataURL() + ")";
 		    }
 	  setTimeout(draw, 42);
 }

@@ -10,13 +10,16 @@ h1{
 	letter-spacing:0.4em;
 }
 
-#acsiiscreen{
-	font-family:monospace;
-	font-size:0.3em;
-	line-height:1em;
-	overflow:auto;
+#asciiscreen {
+	display: table;
+	margin: 0 auto;
+	color: transparent;
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	-webkit-background-clip: text;
+	background-clip: text;
+	filter: brightness(2.0);
 }
-
 input, button{
 	font-size:1em;
 	padding:0.6em 1em;
