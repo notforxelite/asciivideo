@@ -9,3 +9,40 @@ h1{
 	font-family:sans-serif;
 	letter-spacing:0.4em;
 }
+
+#acsiiscreen{
+	font-family:monospace;
+	font-size:0.4em;
+	line-height:1em;
+	overflow:auto;
+}
+
+input, button{
+	font-size:1em;
+	padding:0.6em 1em;
+	margin:0.5em;
+	background:#222;
+	color:white;
+	border:0.1em solid #555;
+}
+
+button:hover{
+	background:#444;
+}
+
+#vin::file-selector-button{
+	font-size:1em;
+	background:#66f;
+	padding:0.6em 1em;
+	color:white;
+	border-radius:1.5em;
+	border:0.1em solid #222;
+	transition:all 0.3s;
+}
+
+#vin::file-selector-button:hover{
+	font-size:1.3em;
+	background:#44e;
+	padding:0.8em 1.2em;
+	border-color:#ddd;
+}
